@@ -27,7 +27,7 @@ def run_timer(minutes, label):
         print('\nВремя вышло!')
         log_session(label, minutes, status='завершён') 
     except KeyboardInterrupt:
-        print('\nТаймер прерван')
+        print('\nТаймер прерван пользователем')
         log_session(label, minutes, status='таймер прерван') 
 
 def main():
