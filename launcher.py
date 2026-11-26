@@ -31,7 +31,7 @@ def run_app(cmd_list):
         logging.info(f"Запуск: {' '.join(cmd_list)}")
     except FileNotFoundError:
         print(f'Не найдено: {cmd_list[0]}')
-        logging.info(f"Запуск: {' '.join(cmd_list)}")
+        logging.error(f"Не найдено приложение: {cmd_list[0]}")
 
 def run_timer_process(minutes, label):
     try:
@@ -58,7 +58,8 @@ def main():
         print(f"Ты выбрал: {choice}")
         try:
             if choice == '0':
-                print('Выход')
+                print('Выход из программы')
+                break
             elif choice == '1':
                 print('Режим: работаю')
                 mode_work()

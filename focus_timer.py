@@ -8,7 +8,7 @@ def parse_args():
                                      epilog='Пример: python focus_timer.py --minutes 5')
     parser.add_argument('--minutes', type=int, default=25, help='Время в минутах')
     parser.add_argument('--label', type=str, default='Время работы', help='Название сеанса')
-    return parser.parse_args()
+    return parser.parse_args() # возвращает объект Namespace с полями args.minutes, args.label
 
 def log_session(label, minutes, status):
     with open('focus_log.txt', 'a', encoding='utf-8') as f:
